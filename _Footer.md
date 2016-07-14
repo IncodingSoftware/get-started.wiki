@@ -1,1 +1,1 @@
-<p>[Next](https://github.com/IncodingSoftware/get-started/wiki/2.-Installation)</p>
+<h3>Incoding Software 2016 (c)</h3>
