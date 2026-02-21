@@ -1,1 +1,1 @@
-<h3>Incoding Software 2016 (c)</h3>
+<h3>Incoding Software 2016-2026 (c)</h3>
